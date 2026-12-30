@@ -35,7 +35,7 @@ svg {display:block}
   transition:opacity .34s,filter .4s,transform .46s;
 }
 .crest {width:clamp(78px,min(10vw,15vh),160px);color:var(--gold);margin-bottom:clamp(10px,2.1vh,32px)}
-.crest text {font:48px Cormorant,serif;fill:currentColor}
+.crest text {font:35px Cormorant,serif;fill:currentColor}
 .caps {font:400 clamp(11px,min(1.05vw,1.62vh),16px)/1.5 var(--sans);letter-spacing:.35em;padding-left:.35em;text-transform:uppercase}
 .names {
   font:400 min(11.6vw,18.7vh,220px)/1.18 Imperial,"Times New Roman",serif;
