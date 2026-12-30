@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff5e5">
+  <title>Maha &amp; Ahmed | Wedding Invitation</title>
+  <meta name="description" content="Join Maha and Ahmed for their wedding at Lavendula Hall on Saturday, 16 January 2027 at 2:00 PM.">
+  <link rel="icon" href="assets/initials.svg">
+  <link rel="stylesheet" href="invitation.css">
+  <script defer src="invitation.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <defs>
+      <g id="sprig">
+        <path d="M75 91Q19 84 23 31"/>
+        <path d="M24 47Q20 23 39 13Q37 26 27 33M34 22L23 40"/>
+        <path d="M23 44Q10 39 13 24Q22 31 23 44M18 34L23 44"/>
+        <path d="M25 55Q24 41 38 36Q37 46 25 55M33 43L25 55"/>
+        <path d="M30 65Q13 60 9 43Q22 48 30 65M17 53L29 64"/>
+        <path d="M35 72Q29 59 40 49Q43 60 35 72M38 58L35 72"/>
+        <path d="M45 80Q27 79 19 65Q33 65 45 80M29 70L43 79"/>
+        <path d="M50 83Q41 77 44 65Q53 73 50 83M47 73L50 83"/>
+        <path d="M64 88Q50 94 36 85Q52 82 64 88M46 86L64 88"/>
+        <path d="M63 87Q54 85 53 75Q62 78 63 87"/>
+      </g>
+      <g id="bird"><path d="M0 1Q9 2 14 10Q17 3 29 0Q20 4 15 13L12 12Q9 5 0 1Z"/></g>
+      <symbol id="envelope" viewBox="0 0 24 24">
+        <rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main>
+    <section id="cover" aria-labelledby="couple">
+      <div class="panel left"></div><div class="panel right"></div>
+      <svg class="birds" aria-hidden="true" viewBox="0 0 170 92">
+        <use href="#bird" transform="translate(9 57) rotate(9) scale(.74)"/>
+        <use href="#bird" transform="translate(53 32) rotate(-12) scale(1.22)"/>
+        <use href="#bird" transform="translate(103 54) rotate(-3) scale(.85)"/>
+        <use href="#bird" transform="translate(132 12) rotate(-14) scale(.62)"/>
+      </svg>
+      <div class="front">
+        <svg class="crest" viewBox="0 0 140 100" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.25">
+            <use href="#sprig"/><use href="#sprig" transform="translate(140 0) scale(-1 1)"/>
+          </g>
+          <text x="37" y="55">M</text><text x="64" y="71">A</text>
+        </svg>
+        <p class="caps">The wedding of</p>
+        <h1 class="names" id="couple"><span>Maha</span> <em>&amp;</em> <span>Ahmed</span></h1>
+        <time class="date" datetime="2027-01-16" aria-label="16 January 2027">16 <b>·</b> 01 <b>·</b> 2027</time>
+        <a class="action" href="#invitation" id="open">
+          <svg aria-hidden="true"><use href="#envelope"/></svg>Open invitation
+        </a>
+      </div>
+    </section>
+    <section id="invitation" aria-labelledby="wedding" tabindex="-1">
+      <div class="details">
+        <p class="caps">Please join us for the wedding of</p>
+        <h2 class="names" id="wedding"><span>Maha</span> <em>&amp;</em> <span>Ahmed</span></h2>
+        <div class="ornament" aria-hidden="true">✧</div>
+        <p class="hint" aria-live="polite">Saturday, 16 January 2027</p>
+        <div class="seals" aria-label="Wedding date" role="group" hidden>
+          <button aria-label="Reveal day" type="button">16</button>
+          <button aria-label="Reveal month" type="button">Jan</button>
+          <button aria-label="Reveal year" type="button">2027</button>
+        </div>
+        <p class="venue">Lavendula Hall</p>
+        <time class="hour" datetime="2027-01-16T14:00:00+02:00">Saturday at 02:00 PM</time>
+        <div class="actions">
+          <a class="action" href="https://maps.app.goo.gl/jjRXNpTmo1zogXb86" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            View location
+          </a>
+          <a class="action light" href="assets/maha-and-ahmed.ics" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></svg>
+            Add to calendar
+          </a>
+        </div>
+        <div class="countdown" hidden>
+          <p class="caps">Counting down to our day</p>
+          <div class="clock" role="timer">
+            <div><span>00</span>Days</div><div><span>00</span>Hours</div>
+            <div><span>00</span>Minutes</div><div><span>00</span>Seconds</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <button class="round" id="close" type="button" aria-label="Back to cover" title="Back to cover" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+  </button>
+  <button class="round" id="music" type="button" aria-label="Play music" title="Play music" aria-pressed="false" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 17V5l11-2v12M9 9l11-2"/>
+      <ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/>
+    </svg>
+    <span aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio src="assets/afternoon.mp3" preload="none" loop></audio>
+  <div id="message" role="status"></div>
+</body>
+</html>

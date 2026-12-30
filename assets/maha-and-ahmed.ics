@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Maha and Ahmed//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:maha-ahmed-20270116T120000Z@wedding.local
+DTSTAMP:20261230T120000Z
+DTSTART:20270116T120000Z
+SUMMARY:Maha & Ahmed's Wedding
+LOCATION:Lavendula Hall
+DESCRIPTION:2 PM Cairo time\nhttps://maps.app.goo.gl/jjRXNpTmo1zogXb86
+URL:https://maps.app.goo.gl/jjRXNpTmo1zogXb86
+END:VEVENT
+END:VCALENDAR
