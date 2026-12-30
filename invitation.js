@@ -27,6 +27,7 @@ invitation.inert = true;
 const music = document.querySelector('#music');
 const player = document.querySelector('audio');
 const message = document.querySelector('#message');
+let musicEnabled = true;
 music.hidden = false;
 function updateMusic() {
   music.setAttribute('aria-pressed', String(!player.paused));
@@ -35,19 +36,26 @@ function updateMusic() {
 }
 player.addEventListener('play', updateMusic);
 player.addEventListener('pause', updateMusic);
-music.addEventListener('click', async () => {
+async function startMusic(automatic = false) {
+  if (!musicEnabled || !player.paused) return;
   message.textContent = '';
-  if (!player.paused) return player.pause();
   try {
     await player.play();
   } catch (error) {
-    if (error.name === 'AbortError') return;
-    player.pause();
     updateMusic();
+    if (automatic || error.name === 'AbortError') return;
     message.textContent = 'Music unavailable. Tap the note to try again.';
     setTimeout(() => { message.textContent = ''; }, 4000);
   }
+}
+music.addEventListener('click', () => {
+  musicEnabled = player.paused;
+  if (musicEnabled) startMusic();
+  else player.pause();
 });
+// A guest's tap can start audio when the browser blocks playback on load.
+openButton.addEventListener('click', () => startMusic());
+startMusic(true);
 
 const countdown = document.querySelector('.countdown');
 const target = Date.parse(document.querySelector('.hour').dateTime);
@@ -137,9 +145,9 @@ function prepareSeal(button) {
     if (button.disabled) return;
     button.disabled = true;
     button.setAttribute('aria-label', button.textContent);
+    celebrate();
     if (!document.querySelector('.seals button:enabled')) {
       hint.textContent = dateText;
-      celebrate();
     }
   }
   button.addEventListener('pointerdown', event => {
