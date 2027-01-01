@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fff5e5">
+  <meta name="theme-color" content="#151515">
   <title>Ahmed &amp; Maha | Wedding Invitation</title>
-  <meta name="description" content="Join Ahmed &amp; Maha for their wedding at Lavendula Hall on Saturday, 16 January 2027 at 2:00 PM.">
+  <meta name="description" content="Join Ahmed &amp; Maha for their wedding at La Vandula Hall on Saturday, 16 January 2027 at 2:00 PM.">
   <link rel="icon" href="assets/initials.svg">
   <link rel="stylesheet" href="invitation.css">
   <script defer src="invitation.js"></script>
@@ -25,7 +25,6 @@
         <path d="M64 88Q50 94 36 85Q52 82 64 88M46 86L64 88"/>
         <path d="M63 87Q54 85 53 75Q62 78 63 87"/>
       </g>
-      <g id="bird"><path d="M0 1Q9 2 14 10Q17 3 29 0Q20 4 15 13L12 12Q9 5 0 1Z"/></g>
       <symbol id="envelope" viewBox="0 0 24 24">
         <rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>
       </symbol>
@@ -35,12 +34,6 @@
   <main>
     <section id="cover" aria-labelledby="couple">
       <div class="panel left"></div><div class="panel right"></div>
-      <svg class="birds" aria-hidden="true" viewBox="0 0 170 92">
-        <use href="#bird" transform="translate(9 57) rotate(9) scale(.74)"/>
-        <use href="#bird" transform="translate(53 32) rotate(-12) scale(1.22)"/>
-        <use href="#bird" transform="translate(103 54) rotate(-3) scale(.85)"/>
-        <use href="#bird" transform="translate(132 12) rotate(-14) scale(.62)"/>
-      </svg>
       <div class="front">
         <svg class="crest" viewBox="0 0 140 100" aria-hidden="true">
           <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.25">
@@ -67,7 +60,7 @@
           <button aria-label="Reveal month" type="button">Jan</button>
           <button aria-label="Reveal year" type="button">2027</button>
         </div>
-        <p class="venue">Lavendula Hall</p>
+        <p class="venue">La Vandula Hall</p>
         <time class="hour" datetime="2027-01-16T14:00:00+02:00">Saturday at 02:00 PM</time>
         <div class="actions">
           <a class="action" href="https://maps.app.goo.gl/jjRXNpTmo1zogXb86" target="_blank" rel="noopener noreferrer">
@@ -99,7 +92,8 @@
     </svg>
     <span aria-hidden="true"><i></i><i></i><i></i><i></i></span>
   </button>
-  <audio src="assets/afternoon.mp3" preload="none" loop></audio>
+  <!-- Replace assets/music.mp3 with your chosen MP3 to change the soundtrack. -->
+  <audio src="assets/music.mp3" preload="none" loop></audio>
   <div id="message" role="status"></div>
 </body>
 </html>
