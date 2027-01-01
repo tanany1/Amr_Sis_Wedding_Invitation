@@ -15,6 +15,8 @@ function showInvitation(open) {
 
 openButton.addEventListener('click', event => {
   event.preventDefault();
+  // Request playback during the guest's gesture, before the reveal animation.
+  startMusic();
   showInvitation(true);
 });
 closeButton.addEventListener('click', () => showInvitation(false));
@@ -27,7 +29,6 @@ invitation.inert = true;
 const music = document.querySelector('#music');
 const player = document.querySelector('audio');
 const message = document.querySelector('#message');
-let musicEnabled = true;
 music.hidden = false;
 function updateMusic() {
   music.setAttribute('aria-pressed', String(!player.paused));
@@ -37,9 +38,9 @@ function updateMusic() {
 player.addEventListener('play', updateMusic);
 player.addEventListener('pause', updateMusic);
 async function startMusic(automatic = false) {
-  if (!musicEnabled || !player.paused) return;
   message.textContent = '';
   try {
+    if (player.error) player.load();
     await player.play();
   } catch (error) {
     updateMusic();
@@ -49,12 +50,10 @@ async function startMusic(automatic = false) {
   }
 }
 music.addEventListener('click', () => {
-  musicEnabled = player.paused;
-  if (musicEnabled) startMusic();
+  if (player.paused) startMusic();
   else player.pause();
 });
-// A guest's tap can start audio when the browser blocks playback on load.
-openButton.addEventListener('click', () => startMusic());
+// Some browsers allow playback immediately on page load.
 startMusic(true);
 
 const countdown = document.querySelector('.countdown');
